@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import { MotionLayer } from "@/components/MotionLayer";
+import { Analytics } from "@vercel/analytics/next";
 
 const SITE_URL = "https://jeremiahdaws.com";
 const NAME = "Jeremiah Daws";
@@ -81,6 +82,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </a>
         {children}
         <MotionLayer />
+        <Analytics />
       </body>
     </html>
   );

@@ -46,6 +46,7 @@ export function Hero() {
 
             <p className="mt-5 max-w-xl text-base leading-snug text-ink/85 md:text-lg">
               Producer / Director at FORM, an Atlanta story company, where I
+              directed <em>The Light</em> for Alliance Defending Freedom and
               direct the animated comedy <em>Calendar Jockeys</em>. Before that,
               six years producing and editing marketing video for Disney. Before
               Disney, freelance editing for National Geographic and Hallmark.

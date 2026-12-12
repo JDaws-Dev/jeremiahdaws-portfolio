@@ -34,6 +34,7 @@ const FLAGSHIPS: Flagship[] = [
       "Tormach (the CNC manufacturer) tapped me to host their official beginner-CNC tutorials. The channel doubles as a teaching sample and a public proof-of-shop.",
     proof: [
       "Tormach Garage Series — official tutorial host (former)",
+      "Newest: Mini Arbor Press build film (Dec 2026)",
       "Top videos: Montessori bed · Ninja Turtles diorama · rideable train",
       "Restoration: Bridgeport mill (Stark Industries makeover)",
       "100+ shop and field videos across YouTube + Instagram",

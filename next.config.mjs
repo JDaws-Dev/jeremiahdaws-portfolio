@@ -18,6 +18,8 @@ const nextConfig = {
       beforeFiles: [
         { source: '/seedance', destination: 'https://seedance-field-guide.vercel.app/seedance' },
         { source: '/seedance/:path*', destination: 'https://seedance-field-guide.vercel.app/seedance/:path*' },
+        { source: '/miniarborpress', destination: 'https://miniarborpress.vercel.app/miniarborpress/' },
+        { source: '/miniarborpress/:path*', destination: 'https://miniarborpress.vercel.app/miniarborpress/:path*' },
       ],
     };
   },

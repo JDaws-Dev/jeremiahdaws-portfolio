@@ -1,7 +1,8 @@
 import Image from "next/image";
-import { IconArrowRight } from "./icons";
+import { IconArrowRight, IconPlay } from "./icons";
 
 const FORM_URL = "https://www.formgreatstories.com/";
+const THE_LIGHT_URL = "https://www.youtube.com/watch?v=a8IJ4qb4PvE";
 
 const WORK = [
   {
@@ -55,7 +56,38 @@ export function FormWork() {
           </p>
         </div>
 
-        <div className="mt-8 grid gap-6 md:grid-cols-3" data-stagger="140">
+        <article className="mt-8 grid gap-6 md:grid-cols-[1.7fr_1fr] md:items-center" data-reveal>
+          <a href={THE_LIGHT_URL} target="_blank" rel="noopener noreferrer" className="group relative block aspect-video overflow-hidden rounded-xl bg-black">
+            <Image
+              src="/portfolio/stills/the-light-adf.jpg"
+              alt="The Light, a film for Alliance Defending Freedom"
+              fill
+              sizes="(min-width: 768px) 40rem, 100vw"
+              className="object-cover transition duration-500 motion-safe:group-hover:scale-[1.02]"
+            />
+            <span className="absolute left-3 top-3 rounded-full bg-paper/95 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-[0.18em] text-ink">
+              Made at FORM
+            </span>
+            <span className="absolute bottom-3 left-3 inline-flex items-center gap-1.5 rounded-full bg-ink/80 px-3 py-1.5 text-xs font-medium text-paper">
+              <IconPlay className="h-3.5 w-3.5" /> Watch · 1:30
+            </span>
+          </a>
+          <div>
+            <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-ink-muted">
+              Film for Alliance Defending Freedom · Director
+            </p>
+            <h3 className="mt-2 text-balance font-serif text-3xl leading-tight">The Light</h3>
+            <p className="mt-3 text-sm leading-relaxed text-ink/75">
+              A film about the courage of girls who speak out. Made with Brett
+              Craig at Based Creative and with FORM. Released December 2026.
+            </p>
+            <a href={THE_LIGHT_URL} target="_blank" rel="noopener noreferrer" className="nudge mt-3 inline-flex items-center gap-1.5 text-sm font-medium transition hover:text-accent">
+              Watch on YouTube <IconArrowRight className="h-4 w-4" />
+            </a>
+          </div>
+        </article>
+
+        <div className="mt-12 grid gap-6 md:grid-cols-3" data-stagger="140">
           {WORK.map((w) => (
             <article key={w.title}>
               <a href={w.href} target="_blank" rel="noopener noreferrer" className="group block">

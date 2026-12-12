@@ -32,7 +32,8 @@ export function WorkHero() {
           <p className="text-base text-ink/80 md:text-lg">
             Producer / Director at{" "}
             <a href="https://www.formgreatstories.com/" target="_blank" rel="noopener noreferrer" className="underline decoration-ink/30 underline-offset-4 transition hover:text-accent">FORM</a>,
-            an Atlanta story company, where I direct the Form Films animated
+            an Atlanta story company, where I directed <em>The Light</em> for
+            Alliance Defending Freedom and direct the Form Films animated
             comedy <em>Calendar Jockeys</em>.
           </p>
           <p className="mt-3 text-base text-ink/80 md:text-lg">
